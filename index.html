@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Home Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.highcharts.com/highcharts.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="dashboard">
+        <header class="header">
+            <h1>Smart Home Dashboard</h1>
+        </header>
+        <main class="main-content">
+            <section class="appliance-status">
+                <h2>Appliance Status</h2>
+                <ul id="appliance-list">
+                    <!-- Appliance statuses will be dynamically populated -->
+                </ul>
+            </section>
+            <section class="electricity-usage">
+                <h2>Electricity Usage</h2>
+                <div class="usage-toggle">
+                    <button id="weekly-btn">Weekly</button>
+                    <button id="monthly-btn">Monthly</button>
+                </div>
+                <div id="usage-chart" class="chart-container"></div>
+            </section>
+            <section class="peak-usage">
+                <h2>Peak Usage</h2>
+                <p id="peak-usage-time">Loading...</p>
+            </section>
+            <section class="highest-consumption">
+                <h2>Highest Consumption Appliance</h2>
+                <p id="highest-appliance">Loading...</p>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
